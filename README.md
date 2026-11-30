@@ -192,4 +192,5 @@ Welcome to AI Tools, a curated collection of cutting-edge AI-powered application
 - **[Base44](https://base44.com/)** - AI-powered no-code / low-code platform for SaaS and internal tools.
 - **[Stitch](https://stitch.withgoogle.com/)** - AI-powered product prototyping tool by Google.
 - **[Hostinger Horizons](https://www.hostinger.com/tr/horizons)** - AI-powered website and application builder.
+- **[Kite](https://kite.new/)** - Agent-first design tool where AI agents (via hosted MCP) and your team edit the same UI canvas; export HTML, React or Tailwind.
 
