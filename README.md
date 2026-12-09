@@ -78,6 +78,7 @@ Welcome to AI Tools, a curated collection of cutting-edge AI-powered application
 - **[shortshort](https://www.shortshort.io)** - Turns one long video into vertical 9:16 shorts of 15-90 seconds, cut on complete sentences, with face-tracking reframing and word-by-word captions.
 - **[RefVid](https://refvid.com)** - Reference-to-video tool that keeps a product's label or a person's face the same across AI video clips, from 1-10 photos.
 - **[BeatMV](https://beatmv.ai)** - AI music video generator that turns any song into a music video that moves with the beat.
+- **[iArt](https://www.iart.ai/)** - Create motion graphics videos from prompts, refine them through conversational edits, and export them for logo animations, kinetic typography and explainers.
 
 ### 4-Audio & Music Generation
 
