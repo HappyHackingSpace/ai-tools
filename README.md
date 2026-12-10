@@ -1,9 +1,11 @@
 <div align="center">
 
-# AI Tools
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="AI Tools — a curated list of AI-powered tools, grouped by use case" src="assets/banner-light.svg" width="100%">
+</picture>
 
-A curated, community-maintained list of AI-powered tools, grouped by use case.<br>
-Find the right tool fast and bring AI into your workflow.
+Find the right AI tool fast and bring it into your workflow.
 
 <!-- tools-badge:start -->
 [![Tools](https://img.shields.io/badge/tools-145-6f42c1?style=flat-square)](#categories)
