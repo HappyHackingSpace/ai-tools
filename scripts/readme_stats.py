@@ -30,7 +30,8 @@ ENTRY_PREFIX = "- **["
 ENTRY_RE = re.compile(
     r"^- \*\*\[(?P<name>[^\]]+)\]\((?P<url>https?://[^)\s]+)\)\*\* - (?P<desc>\S.*\S)$"
 )
-TRACKING_RE = re.compile(r"[?&](utm_[a-z]+|ref|fbclid|gclid)=", re.I)
+TRACKING_RE = re.compile(r"[?&](utm_[\w.-]*|ref|fbclid|gclid|mc_cid|mc_eid)=", re.I)
+BULLET_RE = re.compile(r"^\s*[-*+]\s+\S")
 MAX_DESC = 300
 
 
@@ -71,7 +72,8 @@ def parse(text: str):
             current = {"title": m.group(1), "entries": []}
             categories.append(current)
             continue
-        if not line.startswith(ENTRY_PREFIX):
+        is_entry = line.startswith(ENTRY_PREFIX) or (in_list and current is not None and BULLET_RE.match(line))
+        if not is_entry:
             continue
         if not in_list or current is None:
             errors.append(f"L{lineno}: entry outside a category")
@@ -146,7 +148,11 @@ def main() -> int:
     if check:
         if updated != text:
             # Counts are refreshed automatically after merge, so contributors don't need to.
-            print("\nnote: stats blocks are out of date; they will be regenerated on main.")
+            print(
+                "\nnote: stats blocks are out of date. Contributors don't need to fix this; "
+                "maintainers refresh them with `python3 scripts/readme_stats.py` "
+                "(the README stats workflow does it automatically on main)."
+            )
         return 1 if errors else 0
 
     if updated != text:

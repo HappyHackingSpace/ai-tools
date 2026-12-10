@@ -23,13 +23,23 @@ Thanks for helping keep this list useful. Please read this before opening a pull
 5. **One tool per pull request.** Title it `Add <Tool Name> to <Category>`.
 6. Don't edit the tool counts or badges. They are regenerated automatically after merge.
 
-## Checking locally (optional)
+## Checking locally
+
+Before opening a pull request, run:
 
 ```bash
 python3 scripts/readme_stats.py --check
 ```
 
-The same check runs on every pull request and flags formatting problems, duplicate names or URLs, and tracking parameters.
+It flags formatting problems, duplicate names or URLs, and tracking parameters. The README stats workflow runs the same check on every pull request.
+
+## For maintainers
+
+The tool counts and badge are generated. The README stats workflow regenerates them on `main` after each merge. To refresh them by hand, for example when the workflow is disabled, run the script without flags and commit the result:
+
+```bash
+python3 scripts/readme_stats.py
+```
 
 ## Other changes
 
