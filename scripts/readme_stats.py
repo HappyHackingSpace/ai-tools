@@ -9,6 +9,9 @@ Generated blocks (do not edit by hand):
     <!-- tools-badge:start --> ... <!-- tools-badge:end -->
     <!-- categories:start --> ... <!-- categories:end -->
 
+Tools are the "- **[Name](url)** - Description" lines under "## Category"
+headings between <!-- list:start --> and <!-- list:end -->.
+
 Only the Python standard library is used.
 """
 
@@ -21,7 +24,8 @@ from urllib.parse import urlsplit
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 
-CATEGORY_RE = re.compile(r"^###\s+(\d+)-(.+?)\s*$")
+CATEGORY_RE = re.compile(r"^##\s+(.+?)\s*$")
+LIST_START, LIST_END = "<!-- list:start -->", "<!-- list:end -->"
 ENTRY_PREFIX = "- **["
 ENTRY_RE = re.compile(
     r"^- \*\*\[(?P<name>[^\]]+)\]\((?P<url>https?://[^)\s]+)\)\*\* - (?P<desc>\S.*\S)$"
@@ -49,23 +53,27 @@ def parse(text: str):
     errors: list[str] = []
     current = None
     in_code = False
+    in_list = False
     for lineno, line in enumerate(text.splitlines(), 1):
+        if line.strip() == LIST_START:
+            in_list = True
+            continue
+        if line.strip() == LIST_END:
+            in_list, current = False, None
+            continue
         if line.lstrip().startswith("```"):
             in_code = not in_code
             continue
         if in_code:
             continue
-        m = CATEGORY_RE.match(line)
+        m = CATEGORY_RE.match(line) if in_list else None
         if m:
-            current = {"num": int(m.group(1)), "title": m.group(2), "heading": line[4:].strip(), "entries": []}
+            current = {"title": m.group(1), "entries": []}
             categories.append(current)
-            continue
-        if line.startswith("## "):
-            current = None  # left the list area
             continue
         if not line.startswith(ENTRY_PREFIX):
             continue
-        if current is None:
+        if not in_list or current is None:
             errors.append(f"L{lineno}: entry outside a category")
             continue
         em = ENTRY_RE.match(line)
@@ -99,10 +107,10 @@ def parse(text: str):
 def render(categories) -> tuple[str, str]:
     total = sum(len(c["entries"]) for c in categories)
     badge = f"[![Tools](https://img.shields.io/badge/tools-{total}-6f42c1?style=flat-square)](#categories)"
-    rows = ["| # | Category | Tools |", "|---:|---|---:|"]
+    rows = ["| Category | Tools |", "|---|---:|"]
     for c in categories:
-        rows.append(f"| {c['num']} | [{c['title']}](#{slugify(c['heading'])}) | {len(c['entries'])} |")
-    rows.append(f"| | **Total** | **{total}** |")
+        rows.append(f"| [{c['title']}](#{slugify(c['title'])}) | {len(c['entries'])} |")
+    rows.append(f"| **Total** | **{total}** |")
     return badge, "\n".join(rows)
 
 
@@ -118,7 +126,7 @@ def main() -> int:
     text = README.read_text(encoding="utf-8")
     categories, errors = parse(text)
     if not categories:
-        errors.append("no '### N-Category' headings found")
+        errors.append(f"no '## Category' headings found between {LIST_START} and {LIST_END}")
 
     badge, table = render(categories)
     updated = replace_block(replace_block(text, "tools-badge", badge), "categories", table)
