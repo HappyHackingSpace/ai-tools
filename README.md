@@ -173,6 +173,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Rytr](https://rytr.me/)** - AI writing assistant that helps create high-quality content for various purposes.
 - **[Copy.ai](https://www.copy.ai/)** - AI copywriting tool that generates marketing copy, emails, and social media content.
 - **[kdpbook.io](https://kdpbook.io/)** - AI book studio for Amazon KDP that writes, illustrates and typesets a book described in a chat, then exports the print PDF, full-wrap cover, Kindle EPUB and listing.
+- **[GetYouTubeTranscript](https://getyoutubetranscript.com/)** - Gets the transcript of any YouTube video in any caption language, with AI summaries, translation and chat about the video.
 - **[GuruTrans](https://gurutrans.app/)** - AI translation tools for languages, old English styles, and Morse code, with 5 free translations a day for registered users.
 - **[Spellar](https://spellar.ai/)** - Bot-free, native macOS & iOS meeting assistant, supporting 100+ languages with seamless export of your notes to Notion, Google Docs, Jira & Confluence
 
