@@ -90,6 +90,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Pika Labs](https://pika.art)** - AI tool for text-to-video conversion.
 - **[Synthesia](https://www.synthesia.io)** - AI tool that generates realistic videos from text using avatars.
 - **[HeyGen](https://www.heygen.com)** - AI-powered video production accelerator.
+- **[SpokesX](https://www.spokesx.com)** - AI video workspace for generating script-driven spokesperson clips and prompt-based marketing videos with reusable virtual actors and brand profiles.
 - **[Veed IO](https://www.veed.io/)** - Online video editing tool with subtitles and effects.
 - **[Sora](https://sora.com/)** - OpenAI's AI model for text-to-video generation.
 - **[Invideo AI](https://invideo.io/)** - AI-driven automatic video creation and editing tool.
