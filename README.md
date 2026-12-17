@@ -82,6 +82,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Hailuo AI](https://hailuoai.video/)** - Advanced AI image generator known for ultra-realistic portraits, characters, and stylistic visual outputs.
 - **[Krea AI](https://www.krea.ai/)** - Real-time image generation and editing platform featuring strong fine-tuning, style control, and live rendering capabilities.
 - **[Freepik AI](https://www.freepik.com/ai)** - AI image generation and editing suite built into Freepik's stock asset and design platform.
+- **[Hang a Masterpiece](https://hangamasterpiece.com/your-room)** - AI assistant that reads a photo of your room and suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, previewed on your own wall.
 
 ## Video Generation & Editing
 
