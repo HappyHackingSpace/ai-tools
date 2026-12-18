@@ -193,6 +193,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Evisort](https://www.evisort.com/)** - AI-powered contract management and document analysis tool.
 - **[Kira Systems](https://kirasystems.com/)** - AI-driven contract review and document management tool for legal and financial sectors.
 - **[Sibyl AI](https://sibyls.ai/)** - Sibyl AI uses advanced AI for data analysis, predictions, and decision support.
+- **[Improvado AI Agent](https://improvado.io/products/ai-agent)** - AI assistant for analyzing connected marketing data, visualizing campaign results, and scheduling reports.
 
 ## Cybersecurity
 
