@@ -39,7 +39,7 @@ Amûra AIyê ya rast bi lez bibîne û têxe nav awayê xebata xwe.
 | **Tevahî** | **148** |
 <!-- categories:end -->
 
-> Hejmarên li jor ji aliyê [`scripts/readme_stats.py`](scripts/readme_stats.py) ve tên çêkirin û piştî her mergeê bi awayekî otomatîk tên nûkirin. Dixwazî amûrekê zêde bikî? Pêşî [rêbera beşdariyê](CONTRIBUTING.md) bixwîne.
+> Hejmarên li jor ên vê wergerê ne û bi destan tên nûkirin, ji ber vê yekê dibe ku ji [lîsteya Îngilîzî](README.md) paş bimînin. Dixwazî amûrekê zêde bikî? Pêşî [rêbera beşdariyê](CONTRIBUTING.md) bixwîne.
 
 ---
 
