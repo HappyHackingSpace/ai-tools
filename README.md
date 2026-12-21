@@ -107,6 +107,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[BeatMV](https://beatmv.ai)** - AI music video generator that turns any song into a music video that moves with the beat.
 - **[iArt](https://www.iart.ai/)** - Create motion graphics videos from prompts, refine them through conversational edits, and export them for logo animations, kinetic typography and explainers.
 - **[Vidmoat](https://vidmoat.com/)** - Web video editor with a built-in AI agent that edits uploaded footage from a plain-language brief on an editable timeline, adding captions, colour grading, music, voiceover and AI-generated shots.
+- **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** - Creates narrated videos with captions and lets an MCP client revise a production or retrieve the finished video by task ID.
 
 ## Audio, Voice & Music
 
