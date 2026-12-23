@@ -215,6 +215,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Instantly AI](https://instantly.ai/)** - AI-powered cold email and outreach automation platform.
 - **[Notion AI](https://www.notion.com/product/ai)** - Notion AI enhances productivity by generating, summarizing, and refining content within Notion, leveraging AI for smarter workflows.
 - **[Taskade](https://www.taskade.com/)** - Taskade AI boosts productivity with AI-powered task management, brainstorming, and content generation, streamlining workflows efficiently.
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)** - Zero-auth Remote MCP server (12 read-only tools) and five installable AI agent skills providing 60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical facility lookups.
 
 ## Website & App Builders
 
