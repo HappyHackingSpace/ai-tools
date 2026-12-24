@@ -8,7 +8,7 @@
 Amûra AIyê ya rast bi lez bibîne û têxe nav awayê xebata xwe.
 
 <!-- tools-badge:start -->
-[![Tools](https://img.shields.io/badge/tools-148-6f42c1?style=flat-square)](#kategorî)
+[![Tools](https://img.shields.io/badge/tools-151-6f42c1?style=flat-square)](#kategorî)
 <!-- tools-badge:end -->
 [![Stars](https://img.shields.io/github/stars/HappyHackingSpace/ai-tools?style=flat-square)](https://github.com/HappyHackingSpace/ai-tools/stargazers)
 [![Forks](https://img.shields.io/github/forks/HappyHackingSpace/ai-tools?style=flat-square)](https://github.com/HappyHackingSpace/ai-tools/network/members)
@@ -28,15 +28,15 @@ Amûra AIyê ya rast bi lez bibîne û têxe nav awayê xebata xwe.
 |---|---:|
 | [Chatbot](#chatbot) | 15 |
 | [Çêkirin û Guherandina Wêneyan](#çêkirin-û-guherandina-wêneyan) | 20 |
-| [Çêkirin û Guherandina Vîdeoyan](#çêkirin-û-guherandina-vîdeoyan) | 21 |
+| [Çêkirin û Guherandina Vîdeoyan](#çêkirin-û-guherandina-vîdeoyan) | 23 |
 | [Deng, Axaftin û Muzîk](#deng-axaftin-û-muzîk) | 23 |
 | [Kodnivîsîn û Pêşdebirin](#kodnivîsîn-û-pêşdebirin) | 25 |
 | [Nivîsandin û Kurtkirin](#nivîsandin-û-kurtkirin) | 14 |
-| [Karsazî û Darayî](#karsazî-û-darayî) | 12 |
+| [Karsazî û Darayî](#karsazî-û-darayî) | 13 |
 | [Ewlehiya Sîberê](#ewlehiya-sîberê) | 8 |
 | [Otomasyon û Berhemdarî](#otomasyon-û-berhemdarî) | 6 |
 | [Avakerên Malper û Sepanan](#avakerên-malper-û-sepanan) | 4 |
-| **Tevahî** | **148** |
+| **Tevahî** | **151** |
 <!-- categories:end -->
 
 > Hejmarên li jor ên vê wergerê ne û bi destan tên nûkirin, ji ber vê yekê dibe ku ji [lîsteya Îngilîzî](README.md) paş bimînin. Dixwazî amûrekê zêde bikî? Pêşî [rêbera beşdariyê](CONTRIBUTING.md) bixwîne.
@@ -109,6 +109,8 @@ Amûra AIyê ya rast bi lez bibîne û têxe nav awayê xebata xwe.
 - **[BeatMV](https://beatmv.ai)** - Çêkera klîbên muzîkê ya AIyê ku her stranê vediguherîne klîbeke ku bi rîtmê re diherike.
 - **[iArt](https://www.iart.ai/)** - Ji promptan vîdeoyên motion graphics çêke, bi guherandinên bi axaftinê wan baştir bike û ji bo anîmasyonên logoyê, tîpografiya kînetîk û vîdeoyên ravekirinê derxe.
 - **[Vidmoat](https://vidmoat.com/)** - Edîtora vîdeoyan a webê bi ajanekî AIyê yê hundirîn ku dîmenên barkirî li gorî brîfeke bi zimanê sade li ser timelineeke guherbar diguherîne, binnivîs, rastkirina rengan, muzîk, voiceover û dîmenên bi AIyê çêkirî lê zêde dike.
+- **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** - Vîdeoyên bi vegotin û binnivîsan çêdike, û dihêle klientekî MCPê berhemekê biguherîne an vîdeoya amade bi IDya karê bistîne.
+- **[Magic Hour](https://magichour.ai/)** - Platforma afirandin û guherandina vîdeo, wêne û dengan a bi AIyê ya di gerokê de, bi nivîs-bo-vîdeo, wêne-bo-vîdeo, lip sync û APIyên ji bo pêşdebiran.
 
 ## Deng, Axaftin û Muzîk
 
@@ -195,6 +197,7 @@ Amûra AIyê ya rast bi lez bibîne û têxe nav awayê xebata xwe.
 - **[Evisort](https://www.evisort.com/)** - Amûra rêvebirina peymanan û analîza belgeyan a bi hêza AIyê.
 - **[Kira Systems](https://kirasystems.com/)** - Amûra reviewa peymanan û rêvebirina belgeyan a bi AIyê ji bo sektorên hiqûqî û darayî.
 - **[Sibyl AI](https://sibyls.ai/)** - Sibyl AI ji bo analîza daneyan, pêşbînî û piştgiriya biryaran AIya pêşketî bi kar tîne.
+- **[Improvado AI Agent](https://improvado.io/products/ai-agent)** - Alîkarê AIyê ji bo analîzkirina daneyên marketingê yên girêdayî, nîşandana encamên kampanyayan bi grafîkan û plansazkirina raporan.
 
 ## Ewlehiya Sîberê
 
