@@ -19,6 +19,8 @@ Find the right AI tool fast and bring it into your workflow.
 
 </div>
 
+English · [Kurmancî](README.kmr.md)
+
 ## Categories
 
 <!-- categories:start -->
