@@ -109,7 +109,6 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Vidmoat](https://vidmoat.com/)** - Web video editor with a built-in AI agent that edits uploaded footage from a plain-language brief on an editable timeline, adding captions, colour grading, music, voiceover and AI-generated shots.
 - **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** - Creates narrated videos with captions and lets an MCP client revise a production or retrieve the finished video by task ID.
 - **[Magic Hour](https://magichour.ai/)** - Browser-based AI video, image, and audio creation and editing platform with text-to-video, image-to-video, lip sync, and developer APIs.
-- **[MartLLM](https://martllm.com/)** - API and hosted MCP server that makes videos, pictures, music and speech from many AI models with one key and pay-per-request billing.
 
 ## Audio, Voice & Music
 
@@ -164,6 +163,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Teachable Machine](https://teachablemachine.withgoogle.com/)** - Train a computer to recognize your own images, sounds, & poses. A fast, easy way to create machine learning models for your sites, apps, and more – no expertise or coding required.
 - **[Replicate](https://replicate.com/)** - Run and fine-tune open-source models. Deploy custom models at scale. All with one line of code.
 - **[fal.ai](https://fal.ai/)** - High-performance AI inference platform for image, video, and audio generation with ultra-low latency.
+- **[MartLLM](https://martllm.com/)** - API and hosted MCP server that makes videos, pictures, music and speech from many AI models with one key.
 
 ## Writing & Summarization
 
