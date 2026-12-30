@@ -181,6 +181,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[kdpbook.io](https://kdpbook.io/)** - AI book studio for Amazon KDP that writes, illustrates and typesets a book described in a chat, then exports the print PDF, full-wrap cover, Kindle EPUB and listing.
 - **[GuruTrans](https://gurutrans.app/)** - AI translation tools for languages, old English styles, and Morse code, with 5 free translations a day for registered users.
 - **[Spellar](https://spellar.ai/)** - Bot-free, native macOS & iOS meeting assistant, supporting 100+ languages with seamless export of your notes to Notion, Google Docs, Jira & Confluence
+- **[Build Book](https://buildbook.press)** - AI book creator for Amazon KDP colouring, puzzle, activity and picture books that exports print PDFs, full-wrap covers and EPUBs.
 
 ## Business & Finance
 
