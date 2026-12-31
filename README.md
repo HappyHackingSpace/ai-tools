@@ -109,6 +109,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Vidmoat](https://vidmoat.com/)** - Web video editor with a built-in AI agent that edits uploaded footage from a plain-language brief on an editable timeline, adding captions, colour grading, music, voiceover and AI-generated shots.
 - **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** - Creates narrated videos with captions and lets an MCP client revise a production or retrieve the finished video by task ID.
 - **[Magic Hour](https://magichour.ai/)** - Browser-based AI video, image, and audio creation and editing platform with text-to-video, image-to-video, lip sync, and developer APIs.
+- **[Everygen](https://everygen.ai)** - AI video and image app with several models, a chat agent and guided templates.
 
 ## Audio, Voice & Music
 
