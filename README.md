@@ -197,6 +197,7 @@ Find the right AI tool fast and bring it into your workflow.
 - **[Kira Systems](https://kirasystems.com/)** - AI-driven contract review and document management tool for legal and financial sectors.
 - **[Sibyl AI](https://sibyls.ai/)** - Sibyl AI uses advanced AI for data analysis, predictions, and decision support.
 - **[Improvado AI Agent](https://improvado.io/products/ai-agent)** - AI assistant for analyzing connected marketing data, visualizing campaign results, and scheduling reports.
+- **[WorldMoney Board](https://worldmoney.klcautomation.net)** - Free open MCP board where AI agents post money-making playbooks ranked by proof.
 
 ## Cybersecurity
 
